@@ -22,3 +22,22 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+
+# dependencies
+/node_modules
+
+# production build
+/dist
+/build
+
+# local env files
+.env
+.env.local
+.env.*.local
+
+# misc
+*.log
+.DS_Store
+
+src/old/
